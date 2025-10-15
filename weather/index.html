@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glass Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <main class="glass main">
+      <header>
+        <div class="brand">
+          <div class="logo">W</div>
+          <div>
+            <h1>Weather App</h1>
+            <p class="lead">Realtime weather App</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="search-area">
+        <div class="search">
+          <input id="cityInput" type="search" placeholder="Search city (e.g. London, Karachi)" autocomplete="off" />
+        </div>
+        <div class="suggestions" id="suggestions"></div>
+      </section>
+
+      <section id="weatherCard" class="weather-card">
+        <div class="weather-top">
+          <div class="weather-main">
+            <div class="cond" id="location">Search a city to see weather</div>
+            <div class="temp" id="temperature"></div>
+            <div class="cond" id="conditionText"></div>
+            <div class="meta" id="meta"></div>
+          </div>
+          <div class="center" style="min-width:96px;">
+            <img id="weatherIcon" src="" alt="" style="width:96px;height:96px;display:none" />
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">Tip: Start typing a city name — suggestions appear automatically.</div>
+    </main>
+
+    <aside class="glass sidebar">
+      <div>
+        <h3>Details</h3>
+        <div class="meta" id="details"></div>
+      </div>
+
+      <div>
+        <h3>Feels / Visibility / UV</h3>
+        <div id="extraDetails"></div>
+      </div>
+
+      <div class="footer">Built with ❤️ — WeatherAPI.com</div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
